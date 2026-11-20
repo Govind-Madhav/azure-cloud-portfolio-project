@@ -1,0 +1,10 @@
+﻿Repository: azure-cloud-portfolio-project
+Source folder: E:\My projects\azure-cloud-portfolio-project
+Date: 2026-11-20 21:33:00
+
+Environment and credential files (restore to this exact repository-relative path):
+
+- portfolio-govind-madhav/.env.example
+- portfolio-hemanth-raj/server/.env.example
+
+Each path is relative to this repository root.
